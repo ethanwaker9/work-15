@@ -1,0 +1,25 @@
+AP (Br=2^3)            keys=   26040 (  534.02 MiB) ext=1623.5 ks=   0.00 ntt=12991.0 t=   872.5 ms  err=2^21.5 fail=2^-72.7
+AP (Br=2^5)            keys=   86490 ( 1773.72 MiB) ext=1141.0 ks=   0.00 ntt= 9131.0 t=   613.3 ms  err=2^21.1 fail=2^-74.1
+AP (Br=2^7)            keys=  236220 ( 4844.36 MiB) ext= 897.5 ks=   0.00 ntt= 7183.0 t=   474.4 ms  err=2^21.0 fail=2^-76.5
+GINX binary            keys=    1142 (   27.88 MiB) ext= 571.0 ks=   0.00 ntt= 5713.0 t=   368.8 ms  err=2^19.4 fail=2^-107.8
+GINX* ternary          keys=    2124 (   53.93 MiB) ext= 531.0 ks=   0.00 ntt= 6375.0 t=   491.9 ms  err=2^19.7 fail=2^-134.2
+GINX gaussian          keys=    3720 (   76.29 MiB) ext=1860.0 ks=   0.00 ntt=14883.0 t=  1010.2 ms  err=2^21.9 fail=2^-63.4
+LMKCDEY                keys=     943 (   19.34 MiB) ext= 465.0 ks= 379.25 ntt= 5619.2 t=   391.5 ms  err=2^20.9 fail=2^-78.1
+Traversal              keys=     943 (   19.34 MiB) ext= 465.0 ks= 376.25 ntt= 5604.2 t=   389.3 ms  err=2^20.8 fail=2^-78.1
+Signed keys            keys=    1873 (   38.41 MiB) ext= 465.0 ks= 312.50 ntt= 5285.5 t=   365.8 ms  err=2^20.6 fail=2^-78.3
+S-param K=0            keys=    1420 (   29.12 MiB) ext= 465.0 ks= 312.50 ntt= 5285.5 t=   367.4 ms  err=2^21.0 fail=2^-78.3
+S-param K=1            keys=    2350 (   48.19 MiB) ext= 465.0 ks= 121.00 ntt= 4328.0 t=   300.6 ms  err=2^20.8 fail=2^-78.8
+S-param K=2            keys=    3280 (   67.27 MiB) ext= 465.0 ks=  47.50 ntt= 3960.5 t=   274.1 ms  err=2^20.7 fail=2^-79.0
+S-param K=3            keys=    4210 (   86.34 MiB) ext= 465.0 ks=  18.25 ntt= 3814.2 t=   261.7 ms  err=2^20.5 fail=2^-79.1
+S-param K=4            keys=    5140 (  105.41 MiB) ext= 465.0 ks=   8.25 ntt= 3764.2 t=   254.5 ms  err=2^20.5 fail=2^-79.2
+S-param K=5            keys=    6070 (  124.48 MiB) ext= 465.0 ks=   4.25 ntt= 3744.2 t=   263.9 ms  err=2^20.6 fail=2^-79.2
+S-param K=6            keys=    7000 (  143.55 MiB) ext= 465.0 ks=   2.75 ntt= 3736.8 t=   254.7 ms  err=2^20.5 fail=2^-79.2
+S-param K=7            keys=    7930 (  162.63 MiB) ext= 465.0 ks=   2.00 ntt= 3733.0 t=   255.2 ms  err=2^20.6 fail=2^-79.2
+Girih K=0              keys=    1420 (   29.12 MiB) ext= 465.0 ks= 268.50 ntt= 5065.5 t=   370.6 ms  err=2^20.7 fail=2^-66.3
+Girih K=1              keys=    2350 (   48.19 MiB) ext= 465.0 ks=  86.00 ntt= 4153.0 t=   300.2 ms  err=2^20.8 fail=2^-66.8
+Girih K=2              keys=    3280 (   67.27 MiB) ext= 465.0 ks=  19.50 ntt= 3820.5 t=   274.0 ms  err=2^20.6 fail=2^-67.1
+Girih K=3              keys=    4210 (   86.34 MiB) ext= 465.0 ks=   3.75 ntt= 3741.8 t=   266.4 ms  err=2^20.5 fail=2^-68.4
+Girih K=4              keys=    5140 (  105.41 MiB) ext= 465.0 ks=   1.50 ntt= 3730.5 t=   259.0 ms  err=2^20.6 fail=2^-74.0
+Girih K=5              keys=    6070 (  124.48 MiB) ext= 465.0 ks=   1.00 ntt= 3728.0 t=   256.3 ms  err=2^20.5 fail=2^-76.6
+
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../results/benchmark.csv

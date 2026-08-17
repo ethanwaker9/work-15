@@ -1,0 +1,20 @@
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_pareto.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_exact.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_ksK.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_trans.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_budget.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_sheets.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_window.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_time.eps
+wrote /Users/navid/Documents/Research Projects/FHE/work_15/final_code/scripts/../figures/fig_large.eps
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+wrote scripts/../figures/fig_hist.eps

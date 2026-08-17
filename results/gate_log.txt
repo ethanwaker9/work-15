@@ -1,0 +1,5 @@
+LMKCDEY        blind rot    386.9 ms  tail    0.3 ms  gate    387.2 ms  (99.9% in BR)
+S-param K=7    blind rot    252.2 ms  tail    0.3 ms  gate    252.6 ms  (99.9% in BR)
+Girih K=4      blind rot    256.3 ms  tail    0.3 ms  gate    256.6 ms  (99.9% in BR)
+ksk scalar form: 1.6 MiB
+ksk table form (B=2^5): 49.4 MiB

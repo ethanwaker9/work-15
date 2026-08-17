@@ -1,0 +1,86 @@
+windowed-Horner    2n+w+1       exact=   376.70 sim=   376.71 +-6.95
+traversal          2n+w+1       exact=   374.59 sim=   374.58 +-7.14
+signed-key         4n+w+1       exact=   306.43 sim=   306.36 +-6.93
+S-param K=0        3n+2w+1      exact=   305.73 sim=   306.73 +-6.70
+S-param K=1        5n+2w+1      exact=   123.08 sim=   124.32 +-5.73
+S-param K=2        7n+2w+1      exact=    49.46 sim=    50.29 +-4.22
+S-param K=3        9n+2w+1      exact=    19.84 sim=    20.73 +-3.36
+S-param K=4        11n+2w+1     exact=     7.95 sim=     8.64 +-2.21
+S-param K=5        13n+2w+1     exact=     3.18 sim=     3.84 +-1.66
+S-param K=6        15n+2w+1     exact=     1.27 sim=     1.92 +-1.09
+S-param K=7        17n+2w+1     exact=     0.50 sim=     1.21 +-0.84
+girih K=0 rho=1.1: base=  306.43 ->  280.960  noise x1.097  moves=25.3
+girih K=0 rho=1.25: base=  306.43 ->  263.480  noise x1.244  moves=43.1
+girih K=0 rho=1.5: base=  306.43 ->  245.160  noise x1.491  moves=61.2
+girih K=0 rho=2.0: base=  306.43 ->  223.500  noise x1.987  moves=82.6
+girih K=1 rho=1.1: base=  123.78 ->   98.720  noise x1.096  moves=22.3
+girih K=1 rho=1.25: base=  123.78 ->   87.440  noise x1.242  moves=32.7
+girih K=1 rho=1.5: base=  123.78 ->   73.140  noise x1.484  moves=47.6
+girih K=1 rho=2.0: base=  123.78 ->   60.760  noise x1.964  moves=59.1
+girih K=2 rho=1.1: base=   50.16 ->   33.500  noise x1.095  moves=16.2
+girih K=2 rho=1.25: base=   50.16 ->   23.560  noise x1.235  moves=26.8
+girih K=2 rho=1.5: base=   50.16 ->   17.180  noise x1.462  moves=33.1
+girih K=2 rho=2.0: base=   50.16 ->   12.040  noise x1.865  moves=38.4
+girih K=3 rho=1.1: base=   20.54 ->    7.500  noise x1.090  moves=12.9
+girih K=3 rho=1.25: base=   20.54 ->    3.680  noise x1.209  moves=16.8
+girih K=3 rho=1.5: base=   20.54 ->    2.360  noise x1.307  moves=18.2
+girih K=3 rho=2.0: base=   20.54 ->    2.120  noise x1.317  moves=17.8
+girih K=4 rho=1.1: base=    8.65 ->    1.540  noise x1.059  moves=7.2
+girih K=4 rho=1.25: base=    8.65 ->    0.800  noise x1.108  moves=8.3
+girih K=4 rho=1.5: base=    8.65 ->    0.680  noise x1.093  moves=8.1
+girih K=4 rho=2.0: base=    8.65 ->    0.720  noise x1.111  moves=8.1
+girih K=5 rho=1.1: base=    3.88 ->    0.940  noise x1.032  moves=3.3
+girih K=5 rho=1.25: base=    3.88 ->    0.580  noise x1.034  moves=3.6
+girih K=5 rho=1.5: base=    3.88 ->    0.540  noise x1.038  moves=3.7
+girih K=5 rho=2.0: base=    3.88 ->    0.580  noise x1.059  moves=3.1
+girih K=6 rho=1.1: base=    1.97 ->    0.560  noise x1.022  moves=1.7
+girih K=6 rho=1.25: base=    1.97 ->    0.540  noise x1.038  moves=1.6
+girih K=6 rho=1.5: base=    1.97 ->    0.460  noise x1.036  moves=1.4
+girih K=6 rho=2.0: base=    1.97 ->    0.580  noise x1.015  moves=1.4
+girih K=7 rho=1.1: base=    1.21 ->    0.580  noise x1.009  moves=0.6
+girih K=7 rho=1.25: base=    1.21 ->    0.560  noise x1.023  moves=0.7
+girih K=7 rho=1.5: base=    1.21 ->    0.640  noise x1.031  moves=1.0
+girih K=7 rho=2.0: base=    1.21 ->    0.540  noise x1.024  moves=1.0
+windowed-Horner    2n+w+1       exact=   688.77 sim=   687.91 +-8.37
+traversal          2n+w+1       exact=   685.93 sim=   685.72 +-9.73
+signed-key         4n+w+1       exact=   571.40 sim=   569.93 +-9.19
+S-param K=0        3n+2w+1      exact=   570.68 sim=   570.46 +-9.73
+S-param K=1        5n+2w+1      exact=   252.55 sim=   253.40 +-7.53
+S-param K=2        7n+2w+1      exact=   111.68 sim=   112.86 +-5.18
+S-param K=3        9n+2w+1      exact=    49.35 sim=    49.49 +-4.58
+S-param K=4        11n+2w+1     exact=    21.79 sim=    22.69 +-3.44
+S-param K=5        13n+2w+1     exact=     9.61 sim=    10.70 +-2.90
+S-param K=6        15n+2w+1     exact=     4.24 sim=     4.99 +-2.10
+S-param K=7        17n+2w+1     exact=     1.87 sim=     2.59 +-1.40
+girih K=0 rho=1.1: base=  571.40 ->  513.917  noise x1.098  moves=55.2
+girih K=0 rho=1.25: base=  571.40 ->  491.500  noise x1.246  moves=82.8
+girih K=0 rho=1.5: base=  571.40 ->  460.750  noise x1.494  moves=111.7
+girih K=0 rho=2.0: base=  571.40 ->  425.417  noise x1.989  moves=149.9
+girih K=1 rho=1.1: base=  253.28 ->  211.833  noise x1.098  moves=40.5
+girih K=1 rho=1.25: base=  253.28 ->  178.583  noise x1.245  moves=66.8
+girih K=1 rho=1.5: base=  253.28 ->  161.833  noise x1.493  moves=88.8
+girih K=1 rho=2.0: base=  253.28 ->  126.917  noise x1.982  moves=115.8
+girih K=2 rho=1.1: base=  112.40 ->   78.583  noise x1.097  moves=35.8
+girih K=2 rho=1.25: base=  112.40 ->   57.250  noise x1.243  moves=53.4
+girih K=2 rho=1.5: base=  112.40 ->   47.667  noise x1.484  moves=67.6
+girih K=2 rho=2.0: base=  112.40 ->   34.917  noise x1.941  moves=76.4
+girih K=3 rho=1.1: base=   50.07 ->   23.667  noise x1.096  moves=27.3
+girih K=3 rho=1.25: base=   50.07 ->   11.750  noise x1.237  moves=39.2
+girih K=3 rho=1.5: base=   50.07 ->    7.250  noise x1.450  moves=43.6
+girih K=3 rho=2.0: base=   50.07 ->    6.833  noise x1.434  moves=41.9
+girih K=4 rho=1.1: base=   22.51 ->    5.333  noise x1.089  moves=17.8
+girih K=4 rho=1.25: base=   22.51 ->    2.250  noise x1.157  moves=21.4
+girih K=4 rho=1.5: base=   22.51 ->    1.833  noise x1.177  moves=22.4
+girih K=4 rho=2.0: base=   22.51 ->    1.083  noise x1.155  moves=18.8
+girih K=5 rho=1.1: base=   10.33 ->    1.000  noise x1.053  moves=9.8
+girih K=5 rho=1.25: base=   10.33 ->    1.000  noise x1.034  moves=9.8
+girih K=5 rho=1.5: base=   10.33 ->    0.667  noise x1.034  moves=9.1
+girih K=5 rho=2.0: base=   10.33 ->    0.500  noise x1.058  moves=8.8
+girih K=6 rho=1.1: base=    4.96 ->    0.750  noise x1.023  moves=4.4
+girih K=6 rho=1.25: base=    4.96 ->    0.750  noise x1.037  moves=4.2
+girih K=6 rho=1.5: base=    4.96 ->    0.500  noise x1.016  moves=4.1
+girih K=6 rho=2.0: base=    4.96 ->    0.583  noise x1.011  moves=4.3
+girih K=7 rho=1.1: base=    2.59 ->    0.417  noise x1.004  moves=2.2
+girih K=7 rho=1.25: base=    2.59 ->    0.583  noise x1.026  moves=2.6
+girih K=7 rho=1.5: base=    2.59 ->    0.500  noise x1.033  moves=3.1
+girih K=7 rho=2.0: base=    2.59 ->    0.583  noise x1.026  moves=2.0
