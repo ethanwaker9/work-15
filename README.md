@@ -1,4 +1,4 @@
-# Cheaper Blind Rotation for Practical FHE Bootstrapping
+# Cheaper Blind Rotation for FHE Bootstrapping
 
 ThIS repository contains an implementation of blind
 rotation algorithm compared in our research, all of them built on the same ring
