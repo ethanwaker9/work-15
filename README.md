@@ -5,7 +5,7 @@ rotation algorithm compared in our research, all of them built on the same ring
 arithmetic, the same gadget decomposition and the same key generation, so that
 the provided times and operation counts are directly comparable:
 
-The `girih/blindrot/classic.py` contains AP (CRYPTO 2014 / EUROCRYPT 2015), GINX for binary keys (EUROCRYPT 2016 / ASIACRYPT 2016), GINX with combined keys for ternary keys, and GINX for Gaussian keys. The `girih/blindrot/auto.py` consists of windowed Horner (EUROCRYPT 2023), merged traversal (ASIACRYPT 2025), signed evaluation keys (EUROCRYPT 2024 / TCHES 2024), and shortcut set `S_K` (ASIACRYPT 2025). The `girih/blindrot/girih.py` is our Girih technique.
+The `girih/blindrot/classic.py` contains AP ([CRYPTO 2014](https://doi.org/10.1007/978-3-662-44371-2_17) / [EUROCRYPT 2015](https://doi.org/10.1007/978-3-662-46800-5_24)), GINX for binary keys ([EUROCRYPT 2016](https://doi.org/10.1007/978-3-662-49896-5_19) / [ASIACRYPT 2016](https://doi.org/10.1007/978-3-662-53887-6_1)), GINX with combined keys for ternary keys, and GINX for Gaussian keys. The `girih/blindrot/auto.py` consists of windowed Horner ([EUROCRYPT 2023](https://doi.org/10.1007/978-3-031-30620-4_8)), merged traversal ([ASIACRYPT 2025](https://doi.org/10.1007/978-981-95-5122-4_1)), signed evaluation keys ([EUROCRYPT 2024](https://doi.org/10.1007/978-3-031-58723-8_12) / [TCHES 2024](https://doi.org/10.46586/tches.v2024.i3.418-451)), and shortcut set `S_K` ([ASIACRYPT 2025](https://doi.org/10.1007/978-981-95-5122-4_1)). The `girih/blindrot/girih.py` is our Girih technique.
 
 It also contains the exact average case analysis of our research
 (`girih/analysis.py`), the noise and failure probability model
